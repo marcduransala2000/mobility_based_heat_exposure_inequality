@@ -1,6 +1,6 @@
 # mobility_based_heat_exposure_inequality
 
-Repository for the results of the paper **“Mobility shapes heat exposure inequalities in cities”**
+Repository for the results of the paper **“Daily mobility shapes heat exposure inequalities in cities”**
 
 ## Structure
 
