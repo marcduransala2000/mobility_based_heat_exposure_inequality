@@ -1,6 +1,6 @@
 # mobility_based_heat_exposure_inequality
 
-Repository for the results of the paper **“Daily mobility shapes heat exposure inequalities in cities”**
+Code for the paper **“Daily mobility shapes heat exposure inequalities in cities”** by M. Duran-Sala, M. Mazzoli, M. Hendrick, and G. Manoli.
 
 ## Structure
 
